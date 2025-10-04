@@ -64,16 +64,23 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 
 ### Smart Hopper (_shapeless_)
 
+<table><tr>
+<td>
+
 * 1× Hopper
 * 1× Comparator
 * 1× Quartz
 
-<img height="100" alt="image" src="https://github.com/user-attachments/assets/519ebe8b-633b-4101-b227-bb7d52934a57" />
-
+</td>
+<td><img height="100" alt="image" src="https://github.com/user-attachments/assets/519ebe8b-633b-4101-b227-bb7d52934a57" /></td>
+</tr></table>
 
 ### Filters (_shaped_)
 
 #### Accept Filter
+
+<table><tr>
+<td>
 
 * 4x Iron Ingot
 * 1x Green Dye
@@ -82,9 +89,14 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 * 1x Comparator
 * 1x Quartz
 
-<img height="100" alt="image" src="https://github.com/user-attachments/assets/2745b384-cd29-4b06-8550-415fca50ec2d" />
+</td>
+<td><img height="100" alt="image" src="https://github.com/user-attachments/assets/2745b384-cd29-4b06-8550-415fca50ec2d" /></td>
+</tr></table>
 
 #### Deny Filter
+
+<table><tr>
+<td>
 
 * 4x Iron Ingot
 * 1x Red Dye
@@ -93,9 +105,15 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 * 1x Observer
 * 1x Quartz
 
-<img height="100" alt="image" src="https://github.com/user-attachments/assets/7b7c3ed2-2dcc-4542-a868-98cb97c2752f" />
+</td>
+
+<td><img height="100" alt="image" src="https://github.com/user-attachments/assets/7b7c3ed2-2dcc-4542-a868-98cb97c2752f" /></td>
+</tr></table>
 
 #### Delete Filter
+
+<table><tr>
+<td>
 
 * 4x Iron Ingot
 * 1x Purple Dye
@@ -104,10 +122,16 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 * 1x Comparator
 * 1x TNT
 
-<img height="100" alt="image" src="https://github.com/user-attachments/assets/fbc1dad8-6518-415e-903b-a7c1903bf49b" />
+</td>
+<td><img height="100" alt="image" src="https://github.com/user-attachments/assets/fbc1dad8-6518-415e-903b-a7c1903bf49b" /></td>
+</tr></table>
+
+
+
+
 
 ---
 
-> [!NOTICE]
+> [!NOTE]
 > **Use smart hoppers sparingly.** 
 > They do extra checks and copies per item.
