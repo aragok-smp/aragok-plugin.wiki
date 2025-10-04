@@ -5,7 +5,7 @@ This is indicated by the `[super]` prefix.
 
 * `/privileges` grants/revokes privileges to/from self for 15 minutes.
 * `/privileges [player]` grants/revokes privileges to/from `[player]` for 15 minutes.
-* `/privileges [player] [time]` grants/revokes privileges to/from `[player]` for [time] minute/s.
+* `/privileges [player] [time]` grants/revokes privileges to/from `[player]` for `[time]` minute/s.
 
 > [!NOTE]
 > You can only take privileges from yourself and players **you** granted permission. 
