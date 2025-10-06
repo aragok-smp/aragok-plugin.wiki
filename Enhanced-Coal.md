@@ -43,7 +43,7 @@ Insert one of the specialized coals as **fuel**. Its effects apply **only while 
 | ---------------- | ----------- | ----------- | ---------------- |
 | **Enriched**     | 1.80×       | 0.90×       | 0%               |
 | **Infused**      | 3.00×       | 0.60×       | 8%               |
-| **Supercharged** | 3.20×       | 0.10×       | 15%              |
+| **Supercharged** | 3.20×       | 0.10×       | 18%              |
 
 > [!NOTE]
 > Duplicate chance adds **+1** extra to the output stack when it procs.
