@@ -1,5 +1,7 @@
 # Ender Storage
 
+_(Inspired by Feed the Beast / Ender Storage)_
+
 The **Resonant Ender Storage** is a special container that links to others of its kind using a three-color code.
 Any two _Resonant Ender Chests_ with the same color combination share the same contents.
 
