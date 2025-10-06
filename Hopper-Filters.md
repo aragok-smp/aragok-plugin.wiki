@@ -35,6 +35,9 @@ Enchanted books are supported (stored enchants count for matching).
 
 You do **not** need to name or tag pattern items; only type and (if present) enchantments are considered.
 
+> [!IMPORTANT]
+> **Deny matches only previously accepted items**. To delete iron swords, for example, you need to add one ACCEPT filter and then one DELETE filter with the iron sword.
+
 ---
 
 ## What filters do
@@ -44,11 +47,6 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 * **delete** — if the item is currently accepted, it is deleted immediately.
 
 **Order matters.** A later accept can override an earlier deny, and vice versa. A delete removes the item as soon as it matches while the current state is accepted.
-
-### Implicit behaviour (defaults)
-
-* If **no filter matched** and the hopper has **at least one deny filter**, the item is **implicitly accepted** (deny only the listed things; let others pass).
-* If a **delete** matches **before any decision** (e.g., first filter is delete), it **assumes accept** and **deletes** the item.
 
 ---
 
