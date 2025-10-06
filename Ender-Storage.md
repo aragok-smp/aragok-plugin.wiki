@@ -3,7 +3,7 @@
 The **Resonant Ender Storage** is a special container that links to others of its kind using a three-color code.
 Any two _Resonant Ender Chests_ with the same color combination share the same contents.
 
-<img width="1067" height="375" alt="image" src="https://github.com/user-attachments/assets/715e2db0-8601-429b-a84d-16140f81d629" />
+<img width="1067" height="360" alt="image" src="https://github.com/user-attachments/assets/715e2db0-8601-429b-a84d-16140f81d629" />
 
 ---
 
