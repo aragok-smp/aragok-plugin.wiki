@@ -110,6 +110,9 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 <td><img height="100" alt="image" src="https://github.com/user-attachments/assets/2745b384-cd29-4b06-8550-415fca50ec2d" /></td>
 </tr></table>
 
+> [!NOTE]
+> After some balancing adjustments, you only need **Green Dye**, a **Hopper** and one **Comparator**.
+
 #### Deny Filter
 
 <table><tr>
@@ -127,6 +130,9 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 <td><img height="100" alt="image" src="https://github.com/user-attachments/assets/7b7c3ed2-2dcc-4542-a868-98cb97c2752f" /></td>
 </tr></table>
 
+> [!NOTE]
+> After some balancing adjustments, you only need **Red Dye**, a **Hopper** and one **Observer**.
+
 #### Delete Filter
 
 <table><tr>
@@ -143,9 +149,8 @@ You do **not** need to name or tag pattern items; only type and (if present) enc
 <td><img height="100" alt="image" src="https://github.com/user-attachments/assets/fbc1dad8-6518-415e-903b-a7c1903bf49b" /></td>
 </tr></table>
 
-
-
-
+> [!NOTE]
+> After some balancing adjustments, you only need **Purple Dye**, a **Hopper** and one **TNT**.
 
 ---
 
