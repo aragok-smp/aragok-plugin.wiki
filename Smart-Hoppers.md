@@ -15,6 +15,7 @@ A smart hopper is a hopper that reads special filter bundles you place inside it
    * **Slot 0** (top-left) is the **input buffer**. It is ignored by the filter logic.
    * **Slots 1–4** are for **filters**. Put **accept / deny / delete** filter bundles here.
 3. Put one or more **pattern items** *inside* each filter bundle to describe what it should match.
+4. Fill the right-hand side of the filters (this prevents clutter when the first slot is full)
 
 Filters are checked **in slot order** (left-to-right, top-to-bottom).
 
@@ -36,7 +37,25 @@ Enchanted books are supported (stored enchants count for matching).
 You do **not** need to name or tag pattern items; only type and (if present) enchantments are considered.
 
 > [!IMPORTANT]
-> **Deny matches only previously accepted items**. To delete iron swords, for example, you need to add one ACCEPT filter and then one DELETE filter with the iron sword.
+> **Delete matches only previously **denied** items**.
+---
+
+## Priorities and defaults (*new behavior*)
+
+* The **first filter** sets the **baseline**:
+
+  * First = **accept** → default is **deny** (whitelist style).
+  * First = **deny** → default is **accept** (blacklist style).
+  * First = **delete** → default is **accept**; delete can still trigger on its own (see below).
+
+* As filters are evaluated in order:
+
+  * **accept** → current decision becomes **accept**.
+  * **deny** → current decision becomes **deny**.
+  * **delete** → if current decision is **deny**, it **deletes** the item immediately.
+    If **delete** is the **first** filter and matches, it **deletes** immediately as well.
+
+* If no filter matched at all, the **baseline** (set by the first filter) decides the outcome.
 
 ---
 
